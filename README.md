@@ -89,6 +89,7 @@ This project is for academic purposes (DAA coursework).
 ## 👨‍💻 Author
 
 * Utkarsh Thakur
+* https://github.com/codexUtkarsh2006
 
 ---
 
